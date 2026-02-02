@@ -1,0 +1,23 @@
+.externalCSS{
+    color: blueviolet;
+}
+/* selectors */
+
+/* universal selector (*)
+Element selector (name of tag)
+class selector(.)
+id selector(#)
+Group selector
+attribute selector
+psuedo selector*/ 
+
+p{
+    text-align: center;
+    text-shadow: 1px 2px 3px black;
+}
+#id1{
+    color: aquamarine;
+}
+a:hover{
+    color: blue;
+}

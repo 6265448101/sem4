@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        *{
+            background-color: rgb(144, 144, 208);
+        }
+        .heading{
+            color: rgb(200,0,0);
+            text-decoration:darkblue double line-through;
+            font-family: cursive;
+            text-align: center;
+            border: 5px solid pink;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            padding: 1%;
+        }
+        p{
+            height: 60px;
+            width: 60px;
+            /* padding-top: 5px; */
+            border-radius: 50%;
+            font-size:10px;
+            /* text-align: center; */
+            align-items: center;
+            justify-content: center;
+            display: flex;
+            
+            
+        }
+        .red{
+            color: beige;
+            
+            background-color: red;
+        }
+        .yellow{
+            color: blueviolet;
+            
+            background-color: yellow;
+        }
+        .green{
+            color: aqua;
+           
+            background-color: green;
+        }
+        .traffic-light{
+            font-weight: 900;
+            text-transform: capitalize;
+            height: 350px;
+            width: 65px;
+            border: 2px solid black;
+            align-items: center;
+            justify-content: center;
+            display: flex;
+            flex-direction: column;
+        }
+        .navbar{
+            display: flex;
+            height: 70px;
+            width: 100%;
+            border: 4px solid white;
+            background-color: black;
+        }
+    </style>
+</head>
+<body>
+    <div id="box" style="background-color: blue;">Hello world</div>\
+    <h1 class="heading">heading1</h1>
+    <h2 class="heading">heading2</h2>
+    <h3 class="heading">heaing3</h3>
+
+    <div class="traffic-light">traffic light
+
+        <p class="red">rED</p><br>
+        <p class="yellow">YELLLOW</p><br>
+        <p class="green">GREEN</p>
+</div>
+        <div class="navbar">
+            <p>amazon</p>
+            <p>account</p>
+            <p>mycart</p>
+            <p>contact us</p>
+            <input type="text" placeholder="search amazon.in ">
+            <button>search</button>
+        </div>
+    
+</body>
+</html>
